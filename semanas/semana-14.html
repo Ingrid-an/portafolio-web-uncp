@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Bitácora Semana 14 — Microservicios con Django, contenedorización con Docker y orquestación con Kubernetes. Ingrid Andrade."
+    />
+    <title>Semana 14 · Cuaderno | Ingrid Andrade</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <nav class="nav container">
+        <a href="../index.html" class="logo" aria-label="Volver al inicio"
+          >IA<span>.</span></a
+        >
+        <a href="../index.html#bitacora" class="btn btn-ghost btn-sm"
+          >← Volver al Cuaderno</a
+        >
+      </nav>
+    </header>
+
+    <main class="container section">
+      <div class="section-head">
+        <h1>Semana 14: Microservicios, Docker y Kubernetes</h1>
+        <span class="section-line" aria-hidden="true"></span>
+      </div>
+
+      <article class="experience-card log-entry">
+        <p class="exp-place">
+          Bitácora de Aprendizaje ·
+          <time datetime="2026-12-03">Diciembre 2026</time>
+        </p>
+
+        <section class="log-block">
+          <h3>Temas tratados</h3>
+          <p>
+            Microservicios con Django, contenedorización con <em>Docker</em>
+            (construcción <em>multi-stage</em> y usuario <em>no-root</em>),
+            orquestación con <em>Kubernetes</em> (<em>Deployment</em>,
+            <em>Service</em>, <em>Ingress</em>, <em>ConfigMap</em>,
+            <em>Secret</em> y <em>probes</em>), comunicación inter-servicios,
+            <em>JWT</em>, <em>health checks</em> y escalado horizontal.
+          </p>
+        </section>
+
+        <section class="log-block">
+          <h3>¿Qué aprendí?</h3>
+          <ul class="log-list">
+            <li>
+              <strong>Contenerizar una app Django:</strong> aprendí a empaquetar
+              la aplicación en una imagen de Docker para que se ejecute igual en
+              cualquier entorno.
+            </li>
+            <li>
+              <strong>Varios servicios con docker-compose:</strong> levanté
+              juntos los distintos servicios del proyecto, cada uno con su
+              propia configuración.
+            </li>
+            <li>
+              <strong>Una base de datos por servicio:</strong> entendí por qué
+              cada microservicio administra su propia base de datos
+              PostgreSQL en lugar de compartir una sola.
+            </li>
+            <li>
+              <strong>Comunicación entre microservicios:</strong> aprendí a
+              autenticar las llamadas entre servicios con <em>JWT</em> y a usar
+              un cliente HTTP con reintentos para tolerar fallos
+              momentáneos.
+            </li>
+            <li>
+              <strong>Readiness y liveness probes:</strong> comprendí la
+              diferencia entre comprobar que un contenedor está listo para
+              recibir tráfico y comprobar que sigue vivo.
+            </li>
+            <li>
+              <strong>Escalado horizontal:</strong> aprendí a aumentar el número
+              de réplicas de un servicio con <em>kubectl scale</em>.
+            </li>
+          </ul>
+        </section>
+
+        <section class="log-block">
+          <h3>Laboratorio / Práctica</h3>
+          <ul class="log-list">
+            <li>
+              <strong>Práctica Individual:</strong> desarrollé una API de
+              productos contenerizada con <em>Docker</em> + <em>PostgreSQL</em>
+              e incorporé su <em>health check</em>.
+            </li>
+            <li>
+              <strong>Práctica Grupal:</strong> ecosistema de microservicios
+              <em>Auth</em> + <em>Catálogo</em> —un catálogo de películas estilo
+              Netflix— construido con Docker, Kubernetes y JWT.
+            </li>
+          </ul>
+        </section>
+
+        <section class="log-block">
+          <h3>Herramientas y Validaciones</h3>
+          <ul class="log-list">
+            <li>
+              <strong>Docker</strong> y <strong>Docker Compose.</strong>
+            </li>
+            <li>
+              <strong>Kubernetes</strong> (Minikube / Docker Desktop) para la
+              orquestación.
+            </li>
+            <li><strong>PostgreSQL</strong> como base de datos.</li>
+            <li><strong>Django REST Framework.</strong></li>
+            <li><strong>Postman</strong> para probar los endpoints.</li>
+            <li><strong>VS Code</strong> como editor de trabajo.</li>
+            <li>
+              <strong>Validación:</strong> comprobé el endpoint de health check
+              de cada servicio, la obtención del token JWT y el escalado de
+              réplicas con <em>kubectl scale</em>.
+            </li>
+          </ul>
+        </section>
+
+        <!-- EVIDENCIAS: reemplaza las imágenes en img/ -->
+        <section class="log-block">
+          <h3>Evidencias</h3>
+          <div class="log-gallery">
+            <figure>
+              <img
+                src="img/s14-cinemax.png"
+                alt="Catálogo de películas del ecosistema de microservicios"
+                loading="lazy"
+              />
+              <figcaption>Catálogo de películas — práctica grupal</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="img/s14-health.png"
+                alt="Respuesta del endpoint de health check"
+                loading="lazy"
+              />
+              <figcaption>Health check del servicio</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="img/s14-kubernetes.png"
+                alt="Recursos desplegados en Kubernetes"
+                loading="lazy"
+              />
+              <figcaption>Despliegue en Kubernetes</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="img/s14-jwt.png"
+                alt="Token JWT para la comunicación entre servicios"
+                loading="lazy"
+              />
+              <figcaption>Autenticación con JWT</figcaption>
+            </figure>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a href="../index.html" class="to-top">Volver al inicio ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>

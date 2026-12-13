@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Bitácora Semana 10 — API REST con Node.js, Express y MySQL: proyecto Cafetería. Ingrid Andrade."
+    />
+    <title>Semana 10 · Cuaderno | Ingrid Andrade</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <nav class="nav container">
+        <a href="../index.html" class="logo" aria-label="Volver al inicio"
+          >IA<span>.</span></a
+        >
+        <a href="../index.html#bitacora" class="btn btn-ghost btn-sm"
+          >← Volver al Cuaderno</a
+        >
+      </nav>
+    </header>
+
+    <main class="container section">
+      <div class="section-head">
+        <h1>Semana 10: API REST con Node.js (Cafetería)</h1>
+        <span class="section-line" aria-hidden="true"></span>
+      </div>
+
+      <article class="experience-card log-entry">
+        <p class="exp-place">
+          Bitácora de Aprendizaje ·
+          <time datetime="2026-11-04">Noviembre 2026</time>
+        </p>
+
+        <section class="log-block">
+          <h3>Temas tratados</h3>
+          <p>
+            Construcción de APIs REST: fundamentos de las <em>APIs REST</em>,
+            <em>Node.js</em> como entorno de ejecución, el framework
+            <em>Express</em>, la conexión a una base de datos
+            <em>MySQL</em> y las operaciones <em>CRUD</em>.
+          </p>
+        </section>
+
+        <section class="log-block">
+          <h3>¿Qué aprendí?</h3>
+          <ul class="log-list">
+            <li>
+              <strong>Construir una API REST desde cero:</strong> aprendí a
+              levantar un servidor con Node.js y Express y a exponer recursos
+              mediante endpoints.
+            </li>
+            <li>
+              <strong>Conexión a MySQL:</strong> configuré la conexión de la
+              aplicación a una base de datos MySQL y aprendí a consultar sus
+              tablas desde el código.
+            </li>
+            <li>
+              <strong>CRUD completo:</strong> implementé las cuatro operaciones
+              —crear, leer, actualizar y eliminar— sobre el recurso de
+              productos.
+            </li>
+            <li>
+              <strong>Rutas y controladores:</strong> entendí la importancia de
+              separar la definición de las rutas de la lógica de los
+              controladores para mantener el proyecto ordenado.
+            </li>
+            <li>
+              <strong>Prueba de endpoints:</strong> aprendí a probar cada
+              endpoint enviando peticiones con sus respectivos métodos y cuerpos
+              antes de darlo por terminado.
+            </li>
+          </ul>
+        </section>
+
+        <section class="log-block">
+          <h3>Laboratorio / Práctica</h3>
+          <ul class="log-list">
+            <li>
+              <strong>Práctica Individual:</strong> desarrollé la API REST de
+              una cafetería, con el CRUD de productos construido sobre
+              <em>Node.js</em> + <em>Express</em> + <em>MySQL</em>.
+            </li>
+            <li>
+              <strong>Práctica Grupal:</strong> extensión del proyecto de la
+              cafetería, trabajada en equipo sobre la base de la API
+              individual.
+            </li>
+          </ul>
+        </section>
+
+        <section class="log-block">
+          <h3>Herramientas y Validaciones</h3>
+          <ul class="log-list">
+            <li><strong>Node.js</strong> y <strong>Express.</strong></li>
+            <li><strong>MySQL</strong> como base de datos del proyecto.</li>
+            <li>
+              <strong>Postman</strong> para probar los endpoints del CRUD.
+            </li>
+            <li><strong>VS Code</strong> como editor de trabajo.</li>
+            <li>
+              <strong>Validación:</strong> verifiqué cada operación del CRUD
+              desde Postman y comprobé en MySQL que los cambios quedaran
+              reflejados en la tabla de productos.
+            </li>
+          </ul>
+        </section>
+
+        <!-- EVIDENCIAS: reemplaza las imágenes en img/ -->
+        <section class="log-block">
+          <h3>Evidencias</h3>
+          <div class="log-gallery">
+            <figure>
+              <img
+                src="img/s10-endpoints.png"
+                alt="Endpoints de la API REST de la cafetería"
+                loading="lazy"
+              />
+              <figcaption>Endpoints de la API — Cafetería</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="img/s10-crud-postman.png"
+                alt="Pruebas del CRUD en Postman"
+                loading="lazy"
+              />
+              <figcaption>CRUD probado en Postman</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="img/s10-mysql.png"
+                alt="Base de datos MySQL del proyecto"
+                loading="lazy"
+              />
+              <figcaption>Base de datos en MySQL</figcaption>
+            </figure>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a href="../index.html" class="to-top">Volver al inicio ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Bitácora Semana 09 — Tecnología Web Backend: arquitectura cliente-servidor, PHP y JSP. Ingrid Andrade."
+    />
+    <title>Semana 09 · Cuaderno | Ingrid Andrade</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <nav class="nav container">
+        <a href="../index.html" class="logo" aria-label="Volver al inicio"
+          >IA<span>.</span></a
+        >
+        <a href="../index.html#bitacora" class="btn btn-ghost btn-sm"
+          >← Volver al Cuaderno</a
+        >
+      </nav>
+    </header>
+
+    <main class="container section">
+      <div class="section-head">
+        <h1>Semana 09: Tecnología Web Backend (PHP y JSP)</h1>
+        <span class="section-line" aria-hidden="true"></span>
+      </div>
+
+      <article class="experience-card log-entry">
+        <p class="exp-place">
+          Bitácora de Aprendizaje ·
+          <time datetime="2026-10-28">Octubre 2026</time>
+        </p>
+
+        <section class="log-block">
+          <h3>Temas tratados</h3>
+          <p>
+            Primera semana dedicada al lado del servidor: Tecnología Web
+            Backend, arquitectura Cliente-Servidor, servidores web, los
+            lenguajes <em>PHP</em> y <em>JSP</em>, y el ciclo de vida y
+            despliegue de una aplicación web.
+          </p>
+        </section>
+
+        <section class="log-block">
+          <h3>¿Qué aprendí?</h3>
+          <ul class="log-list">
+            <li>
+              <strong>Frontend y backend:</strong> aprendí a distinguir qué
+              parte de la aplicación se ejecuta en el navegador del usuario y
+              qué parte se ejecuta en el servidor, y por qué la validación real
+              de los datos debe hacerse del lado del servidor.
+            </li>
+            <li>
+              <strong>Arquitectura Cliente-Servidor:</strong> entendí cómo el
+              cliente envía una petición, el servidor web la recibe, la delega
+              al intérprete correspondiente y devuelve una respuesta ya
+              construida.
+            </li>
+            <li>
+              <strong>Servidores web:</strong> comprendí el rol del servidor web
+              como intermediario y la diferencia entre servir contenido estático
+              y generar contenido dinámico.
+            </li>
+            <li>
+              <strong>Procesamiento de formularios con PHP:</strong> aprendí a
+              capturar los datos enviados por un formulario y a mostrarlos en
+              una página de resultado generada en el servidor.
+            </li>
+            <li>
+              <strong>Procesamiento de formularios con JSP:</strong> repliqué el
+              mismo flujo en el entorno Java, comparando la sintaxis y el modo
+              en que cada tecnología recibe los parámetros de la petición.
+            </li>
+            <li>
+              <strong>Ciclo de vida y despliegue:</strong> seguí el recorrido
+              completo de una petición HTTP (petición, procesamiento, respuesta)
+              y revisé las fases de despliegue de una aplicación web.
+            </li>
+          </ul>
+        </section>
+
+        <section class="log-block">
+          <h3>Laboratorio / Práctica</h3>
+          <ul class="log-list">
+            <li>
+              <strong>Práctica Individual:</strong> desarrollé un formulario en
+              <em>PHP</em> con su correspondiente página de resultado y un
+              formulario en <em>JSP</em> con su propia página de resultado. En
+              ambos casos el objetivo fue la captura y el procesamiento de los
+              datos del lado del servidor.
+            </li>
+            <li>
+              <strong>Práctica Grupal:</strong> mejora y extensión de la
+              práctica individual, trabajada en equipo a partir de los
+              formularios en PHP y JSP ya desarrollados.
+            </li>
+          </ul>
+        </section>
+
+        <section class="log-block">
+          <h3>Herramientas y Validaciones</h3>
+          <ul class="log-list">
+            <li><strong>PHP</strong> y <strong>JSP</strong> como lenguajes de servidor.</li>
+            <li>
+              <strong>Apache</strong> para PHP y <strong>Tomcat</strong> para
+              JSP como servidores de aplicación.
+            </li>
+            <li><strong>VS Code</strong> como editor de trabajo.</li>
+            <li>
+              <strong>Validación:</strong> comprobé que los datos enviados desde
+              cada formulario llegaran completos a su página de resultado.
+            </li>
+          </ul>
+        </section>
+
+        <!-- EVIDENCIAS: reemplaza las imágenes en img/ -->
+        <section class="log-block">
+          <h3>Evidencias</h3>
+          <div class="log-gallery">
+            <figure>
+              <img
+                src="img/s9-form-php.png"
+                alt="Formulario desarrollado en PHP"
+                loading="lazy"
+              />
+              <figcaption>Formulario en PHP</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="img/s9-resultado-php.png"
+                alt="Página de resultado del formulario PHP"
+                loading="lazy"
+              />
+              <figcaption>Página de resultado — PHP</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="img/s9-form-jsp.png"
+                alt="Formulario desarrollado en JSP"
+                loading="lazy"
+              />
+              <figcaption>Formulario en JSP</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="img/s9-resultado-jsp.png"
+                alt="Página de resultado del formulario JSP"
+                loading="lazy"
+              />
+              <figcaption>Página de resultado — JSP</figcaption>
+            </figure>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a href="../index.html" class="to-top">Volver al inicio ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>

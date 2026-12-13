@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Bitácora Semana 13 — Django REST Framework: serialización, ViewSets, filtros, paginación y documentación OpenAPI. Ingrid Andrade."
+    />
+    <title>Semana 13 · Cuaderno | Ingrid Andrade</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <nav class="nav container">
+        <a href="../index.html" class="logo" aria-label="Volver al inicio"
+          >IA<span>.</span></a
+        >
+        <a href="../index.html#bitacora" class="btn btn-ghost btn-sm"
+          >← Volver al Cuaderno</a
+        >
+      </nav>
+    </header>
+
+    <main class="container section">
+      <div class="section-head">
+        <h1>Semana 13: Django REST Framework</h1>
+        <span class="section-line" aria-hidden="true"></span>
+      </div>
+
+      <article class="experience-card log-entry">
+        <p class="exp-place">
+          Bitácora de Aprendizaje ·
+          <time datetime="2026-11">Noviembre 2026</time>
+        </p>
+
+        <section class="log-block">
+          <h3>Temas tratados</h3>
+          <p>
+            <em>Django REST Framework</em> (DRF): serialización con
+            <em>ModelSerializer</em>, <em>HyperlinkedModelSerializer</em> y
+            serialización anidada; <em>ViewSets</em> y <em>routers</em>;
+            filtrado, búsqueda y paginación; <em>throttling</em>; autenticación
+            por token y <em>JWT</em>; y documentación
+            <em>OpenAPI/Swagger</em>.
+          </p>
+        </section>
+
+        <section class="log-block">
+          <h3>¿Qué aprendí?</h3>
+          <ul class="log-list">
+            <li>
+              <strong>APIs REST con DRF:</strong> aprendí a construir una API
+              completa apoyándome en las herramientas que el framework ya
+              ofrece, en lugar de escribir cada respuesta a mano.
+            </li>
+            <li>
+              <strong>Serialización avanzada:</strong> trabajé con
+              serializadores anidados y campos calculados para devolver la
+              información ya preparada para el cliente.
+            </li>
+            <li>
+              <strong>ViewSets y acciones personalizadas:</strong> entendí cómo
+              un ViewSet agrupa las operaciones de un recurso y cómo añadir
+              acciones propias con <em>@action</em>.
+            </li>
+            <li>
+              <strong>Filtros, búsqueda y ordenamiento:</strong> aprendí a dejar
+              que el cliente consulte solo los datos que necesita, filtrando,
+              buscando y ordenando desde la propia petición.
+            </li>
+            <li>
+              <strong>Paginación:</strong> comprendí la importancia de paginar
+              los listados largos en lugar de devolver todos los registros de
+              una vez.
+            </li>
+            <li>
+              <strong>Seguridad con tokens:</strong> aprendí a proteger los
+              endpoints exigiendo un token de autenticación.
+            </li>
+            <li>
+              <strong>Documentación interactiva:</strong> generé la
+              documentación de la API con Swagger y Redoc, de modo que los
+              endpoints pueden probarse desde el navegador.
+            </li>
+          </ul>
+        </section>
+
+        <section class="log-block">
+          <h3>Laboratorio / Práctica</h3>
+          <ul class="log-list">
+            <li>
+              <strong>Práctica Individual:</strong> desarrollé la API REST de
+              una biblioteca —libros, préstamos y usuarios— acompañada de su
+              interfaz web.
+            </li>
+            <li>
+              <strong>Práctica Grupal:</strong> API REST de un e-commerce con
+              una interfaz web minimalista, desarrollada en equipo.
+            </li>
+          </ul>
+        </section>
+
+        <section class="log-block">
+          <h3>Herramientas y Validaciones</h3>
+          <ul class="log-list">
+            <li><strong>Django REST Framework.</strong></li>
+            <li>
+              <strong>Swagger / Redoc</strong> para la documentación
+              interactiva.
+            </li>
+            <li><strong>Postman</strong> para probar los endpoints.</li>
+            <li><strong>SQLite</strong> como base de datos del proyecto.</li>
+            <li><strong>VS Code</strong> como editor de trabajo.</li>
+            <li>
+              <strong>Validación:</strong> probé cada endpoint desde Postman y
+              desde la documentación de Swagger, verificando los filtros, la
+              paginación y el acceso con token.
+            </li>
+          </ul>
+        </section>
+
+        <!-- EVIDENCIAS: reemplaza las imágenes en img/ -->
+        <section class="log-block">
+          <h3>Evidencias</h3>
+          <div class="log-gallery">
+            <figure>
+              <img
+                src="img/s13-biblioteca.png"
+                alt="Interfaz web de la API de biblioteca"
+                loading="lazy"
+              />
+              <figcaption>API de biblioteca con interfaz web</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="img/s13-swagger.png"
+                alt="Documentación de la API en Swagger"
+                loading="lazy"
+              />
+              <figcaption>Documentación OpenAPI — Swagger</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="img/s13-ecommerce.png"
+                alt="Interfaz web minimalista del e-commerce"
+                loading="lazy"
+              />
+              <figcaption>E-commerce — práctica grupal</figcaption>
+            </figure>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a href="../index.html" class="to-top">Volver al inicio ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>

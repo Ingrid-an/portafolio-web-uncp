@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Bitácora Semana 11 — Django y el patrón MTV: ORM, QuerySets, vistas FBV/CBV y plantillas. Ingrid Andrade."
+    />
+    <title>Semana 11 · Cuaderno | Ingrid Andrade</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <nav class="nav container">
+        <a href="../index.html" class="logo" aria-label="Volver al inicio"
+          >IA<span>.</span></a
+        >
+        <a href="../index.html#bitacora" class="btn btn-ghost btn-sm"
+          >← Volver al Cuaderno</a
+        >
+      </nav>
+    </header>
+
+    <main class="container section">
+      <div class="section-head">
+        <h1>Semana 11: Django MTV</h1>
+        <span class="section-line" aria-hidden="true"></span>
+      </div>
+
+      <article class="experience-card log-entry">
+        <p class="exp-place">
+          Bitácora de Aprendizaje ·
+          <time datetime="2026-11">Noviembre 2026</time>
+        </p>
+
+        <section class="log-block">
+          <h3>Temas tratados</h3>
+          <p>
+            Introducción al framework <em>Django</em> y a su patrón
+            <em>MTV</em> (Model-Template-View): el <em>ORM</em> y los
+            <em>QuerySets</em> con evaluación perezosa (<em>lazy
+            evaluation</em>), las vistas basadas en funciones (<em>FBV</em>) y
+            en clases (<em>CBV</em>), y las plantillas con herencia.
+          </p>
+        </section>
+
+        <section class="log-block">
+          <h3>¿Qué aprendí?</h3>
+          <ul class="log-list">
+            <li>
+              <strong>El patrón MTV:</strong> comprendí la división entre
+              Modelo, Plantilla y Vista en Django y su equivalencia con el
+              patrón MVC clásico.
+            </li>
+            <li>
+              <strong>ORM y QuerySets perezosos:</strong> aprendí que un
+              QuerySet no consulta la base de datos hasta que realmente se
+              evalúa, lo que permite encadenar filtros sin generar consultas
+              innecesarias.
+            </li>
+            <li>
+              <strong>FBV frente a CBV:</strong> entendí la diferencia entre
+              escribir una vista como función y resolverla con una vista basada
+              en clases como <em>ListView</em>, que ya trae el comportamiento
+              habitual de listado.
+            </li>
+            <li>
+              <strong>Herencia de plantillas:</strong> aprendí a definir una
+              plantilla base con bloques y a extenderla desde las demás
+              páginas, evitando repetir la estructura del sitio.
+            </li>
+            <li>
+              <strong>Routing con reversibilidad:</strong> comprendí la utilidad
+              de nombrar las rutas con <em>name</em> para referirlas desde las
+              plantillas sin escribir la URL a mano.
+            </li>
+          </ul>
+        </section>
+
+        <section class="log-block">
+          <h3>Laboratorio / Práctica</h3>
+          <ul class="log-list">
+            <li>
+              <strong>Práctica Individual:</strong> desarrollé el catálogo de
+              productos tecnológicos <em>"Amazon Electronic Store"</em> con
+              Django, aplicando el patrón MTV, plantillas con herencia y
+              filtros sobre el catálogo.
+            </li>
+            <li>
+              <strong>Práctica Grupal:</strong> portal de eventos desarrollado
+              en equipo, organizando el trabajo con <em>Git Flow</em>.
+            </li>
+          </ul>
+        </section>
+
+        <section class="log-block">
+          <h3>Herramientas y Validaciones</h3>
+          <ul class="log-list">
+            <li><strong>Django</strong> y <strong>Python.</strong></li>
+            <li><strong>SQLite</strong> como base de datos del proyecto.</li>
+            <li><strong>VS Code</strong> como editor de trabajo.</li>
+            <li>
+              <strong>GitHub:</strong> Pull Requests y Code Review para integrar
+              el trabajo del portal de eventos.
+            </li>
+            <li>
+              <strong>Validación:</strong> revisé el catálogo desde el navegador
+              y el panel de administración de Django para confirmar que los
+              productos registrados se mostraran correctamente.
+            </li>
+          </ul>
+        </section>
+
+        <!-- EVIDENCIAS: reemplaza las imágenes en img/ -->
+        <section class="log-block">
+          <h3>Evidencias</h3>
+          <div class="log-gallery">
+            <figure>
+              <img
+                src="img/s11-catalogo.png"
+                alt="Catálogo de productos tecnológicos en Django"
+                loading="lazy"
+              />
+              <figcaption>Catálogo — Amazon Electronic Store</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="img/s11-home.png"
+                alt="Página de inicio del proyecto Django"
+                loading="lazy"
+              />
+              <figcaption>Página de inicio con plantilla heredada</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="img/s11-admin.png"
+                alt="Panel de administración de Django"
+                loading="lazy"
+              />
+              <figcaption>Panel de administración de Django</figcaption>
+            </figure>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a href="../index.html" class="to-top">Volver al inicio ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>

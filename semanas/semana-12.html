@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Bitácora Semana 12 — Formularios, Django Admin, middleware, sesiones y seguridad en Django. Ingrid Andrade."
+    />
+    <title>Semana 12 · Cuaderno | Ingrid Andrade</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <nav class="nav container">
+        <a href="../index.html" class="logo" aria-label="Volver al inicio"
+          >IA<span>.</span></a
+        >
+        <a href="../index.html#bitacora" class="btn btn-ghost btn-sm"
+          >← Volver al Cuaderno</a
+        >
+      </nav>
+    </header>
+
+    <main class="container section">
+      <div class="section-head">
+        <h1>
+          Semana 12: Formularios, Admin y Seguridad en Django
+          (velvetique_beauty)
+        </h1>
+        <span class="section-line" aria-hidden="true"></span>
+      </div>
+
+      <article class="experience-card log-entry">
+        <p class="exp-place">
+          Bitácora de Aprendizaje ·
+          <time datetime="2026-11-18">Noviembre 2026</time>
+        </p>
+
+        <section class="log-block">
+          <h3>Temas tratados</h3>
+          <p>
+            Gestión de formularios en Django, personalización del
+            <em>Django Admin</em>, uso de <em>middleware</em>, manejo de
+            <em>sesiones</em> y control de
+            <em>autenticación y autorización</em>.
+          </p>
+        </section>
+
+        <section class="log-block">
+          <h3>¿Qué aprendí?</h3>
+          <ul class="log-list">
+            <li>
+              <strong>Formularios en Django:</strong> aprendí a declarar
+              formularios, a procesarlos en la vista y a validar los datos
+              recibidos antes de guardarlos.
+            </li>
+            <li>
+              <strong>Django Admin:</strong> aprendí a personalizar el panel de
+              administración para que muestre y organice la información del
+              proyecto según lo que necesito revisar.
+            </li>
+            <li>
+              <strong>Middleware:</strong> entendí qué es un middleware y cómo
+              se intercala en el procesamiento de cada petición y respuesta.
+            </li>
+            <li>
+              <strong>Sesiones:</strong> comprendí cómo Django mantiene la
+              información del usuario entre peticiones mediante el manejo de
+              sesiones.
+            </li>
+            <li>
+              <strong>Autenticación y autorización:</strong> implementé el
+              inicio y cierre de sesión (<em>login</em> / <em>logout</em>) y
+              aprendí a restringir el acceso según los permisos de cada usuario.
+            </li>
+          </ul>
+        </section>
+
+        <section class="log-block">
+          <h3>Laboratorio / Práctica</h3>
+          <ul class="log-list">
+            <li>
+              <strong>Práctica Individual:</strong> desarrollé
+              <em>"velvetique_beauty"</em>, una aplicación con formularios,
+              Django Admin personalizado, middleware, manejo de sesiones y
+              control de autenticación y autorización.
+            </li>
+            <li>
+              <strong>Práctica Grupal:</strong> extensión de
+              <em>velvetique_beauty</em>, trabajada en equipo sobre la
+              aplicación individual.
+            </li>
+          </ul>
+        </section>
+
+        <section class="log-block">
+          <h3>Herramientas y Validaciones</h3>
+          <ul class="log-list">
+            <li><strong>Django</strong> y <strong>Python.</strong></li>
+            <li>
+              <strong>Django Admin</strong> como panel de gestión del proyecto.
+            </li>
+            <li><strong>VS Code</strong> como editor de trabajo.</li>
+            <li>
+              <strong>Validación:</strong> comprobé que los formularios
+              rechazaran los datos inválidos y que las vistas protegidas solo
+              fueran accesibles tras iniciar sesión y con los permisos
+              correspondientes.
+            </li>
+          </ul>
+        </section>
+
+        <!-- EVIDENCIAS: reemplaza las imágenes en img/ -->
+        <section class="log-block">
+          <h3>Evidencias</h3>
+          <div class="log-gallery">
+            <figure>
+              <img
+                src="img/s12-form.png"
+                alt="Formulario de velvetique_beauty en Django"
+                loading="lazy"
+              />
+              <figcaption>Formulario — velvetique_beauty</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="img/s12-admin.png"
+                alt="Django Admin personalizado"
+                loading="lazy"
+              />
+              <figcaption>Django Admin personalizado</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="img/s12-login.png"
+                alt="Pantalla de inicio de sesión"
+                loading="lazy"
+              />
+              <figcaption>Autenticación — inicio de sesión</figcaption>
+            </figure>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a href="../index.html" class="to-top">Volver al inicio ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
