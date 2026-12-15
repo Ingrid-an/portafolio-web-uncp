@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Portafolio profesional de Ivette Andrade Egoavil — Desarrolladora Frontend."
+      content="Portafolio virtual de aprendizaje de Ingrid Ivette Andrade Egoavil — Desarrollo de Aplicaciones Web (IS093A), UNCP."
     />
-    <title>Ingrid Andrade Egoavil · Frontend Developer</title>
+    <title>Ingrid Andrade Egoavil · Portafolio de Desarrollo Web</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -26,9 +26,10 @@
         </button>
         <ul class="nav-links" id="navLinks">
           <li><a href="#inicio">Inicio</a></li>
-          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#proceso">Proceso</a></li>
+          <li><a href="#experiencia">Experiencia</a></li>
           <li><a href="#bitacora">Cuaderno</a></li>
-          <li><a href="#reflexion">Reflexión</a></li>
+          <li><a href="reflexion.html">Reflexión</a></li>
           <li><a href="#contacto" class="nav-cta">Contacto ↗</a></li>
         </ul>
       </nav>
@@ -48,13 +49,17 @@
             limpios y accesibles.
           </p>
 
+          <div class="chip-row" style="margin-bottom: 30px">
+            <span class="chip chip-pink">Ingeniería de Sistemas · UNCP</span>
+            <span class="chip chip-cream">Desarrollo de Aplicaciones Web</span>
+            <span class="chip">IS093A</span>
+          </div>
+
           <div class="hero-actions">
-            <a href="#proyectos" class="btn btn-primary"
-              >Ver proyectos <span class="arrow">↗</span></a
+            <a href="#bitacora" class="btn btn-primary"
+              >Ver mi cuaderno <span class="arrow">↗</span></a
             >
-            <a href="mailto:e_2021200768A@uncp.edu.pe" class="btn btn-ghost"
-              >Contáctame</a
-            >
+            <a href="reflexion.html" class="btn btn-ghost">Reflexión final</a>
           </div>
 
           <ul class="social-links" aria-label="Enlaces de contacto">
@@ -103,7 +108,7 @@
 
         <div class="hero-photo">
           <div class="photo-frame">
-            <img src="FOTO.jpg" alt="Ivette Andrade Egoavil" />
+            <img src="FOTO.jpg" alt="Ingrid Ivette Andrade Egoavil" />
           </div>
           <span class="photo-tag"
             >Disponible para<br /><strong>PROYECTOS</strong></span
@@ -114,6 +119,14 @@
       <!-- ================= STATS ================= -->
       <section class="stats container" aria-label="Datos rápidos">
         <div class="stat">
+          <span class="stat-num">15</span>
+          <span class="stat-label">Semanas de bitácora</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">Fullstack</span>
+          <span class="stat-label">Alcance del curso</span>
+        </div>
+        <div class="stat">
           <span class="stat-num">Frontend</span>
           <span class="stat-label">Rol de preferencia</span>
         </div>
@@ -121,26 +134,63 @@
           <span class="stat-num">UI / UX</span>
           <span class="stat-label">Enfoque de trabajo</span>
         </div>
-        <div class="stat">
-          <span class="stat-num">1</span>
-          <span class="stat-label">Experiencia laboral</span>
+      </section>
+
+      <!-- ================= PROCESO ================= -->
+      <section class="section container" id="proceso">
+        <div class="section-head">
+          <h2>Mi proceso de trabajo</h2>
+          <span class="section-line" aria-hidden="true"></span>
         </div>
-        <div class="stat">
-          <span class="stat-num">14</span>
-          <span class="stat-label">Semanas</span>
+        <p class="section-intro">
+          La forma en que abordé cada laboratorio del curso, de la consigna a la
+          evidencia documentada.
+        </p>
+
+        <div class="process-grid">
+          <article class="process-step">
+            <span class="step-num">01</span>
+            <h3>Análisis</h3>
+            <p>
+              Leo la guía de la semana, identifico los requisitos funcionales y
+              decido qué tecnología resuelve mejor el problema.
+            </p>
+          </article>
+          <article class="process-step">
+            <span class="step-num">02</span>
+            <h3>Diseño</h3>
+            <p>
+              Planteo la estructura: modelos, rutas y componentes, cuidando la
+              jerarquía visual y la accesibilidad desde el inicio.
+            </p>
+          </article>
+          <article class="process-step">
+            <span class="step-num">03</span>
+            <h3>Desarrollo</h3>
+            <p>
+              Construyo por partes y versiono con Git, trabajando en ramas y
+              resolviendo los Pull Requests cuando el proyecto es grupal.
+            </p>
+          </article>
+          <article class="process-step">
+            <span class="step-num">04</span>
+            <h3>Validación</h3>
+            <p>
+              Pruebo la aplicación, reviso con las herramientas de auditoría y
+              dejo registrada la evidencia en esta bitácora.
+            </p>
+          </article>
         </div>
       </section>
 
       <!-- ================= EXPERIENCIA ================= -->
-      <!-- ================= EXPERIENCIA ================= -->
       <section class="section container" id="experiencia">
         <div class="section-head">
           <h2>Experiencia</h2>
-          <span class="section-line"></span>
+          <span class="section-line" aria-hidden="true"></span>
         </div>
 
         <div class="experience-grid">
-          <!-- RECUADRO 1 -->
           <div class="experience-card">
             <div class="exp-icon">
               <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -160,7 +210,6 @@
             </div>
           </div>
 
-          <!-- RECUADRO 2 -->
           <div class="experience-card">
             <div class="exp-icon">
               <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -182,11 +231,35 @@
         </div>
       </section>
 
-      <!-- ================= PROYECTOS ================= -->
-      <section class="section container" id="proyectos">
+      <!-- ================= STACK ================= -->
+      <section class="section container" id="stack">
         <div class="section-head">
-          <h2>Proyectos</h2>
-          <span class="section-line"></span>
+          <h2>Stack recorrido</h2>
+          <span class="section-line" aria-hidden="true"></span>
+        </div>
+
+        <div class="experience-grid">
+          <div class="panel-pink">
+            <p class="eyebrow" style="color: rgba(42, 16, 25, 0.62)">
+              Frontend
+            </p>
+            <h3 style="margin: 8px 0 12px">Del HTML semántico a React 19</h3>
+            <p>
+              Maquetación accesible con Grid y Flexbox, frameworks CSS,
+              JavaScript vanilla con Canvas, y el ecosistema React con Vite,
+              Router, Hooks y TypeScript.
+            </p>
+          </div>
+
+          <div class="panel-cream">
+            <p class="eyebrow" style="color: rgba(36, 29, 18, 0.62)">Backend</p>
+            <h3 style="margin: 8px 0 12px">De PHP y JSP a microservicios</h3>
+            <p>
+              Procesamiento en servidor con PHP y JSP, APIs REST con Node.js y
+              Express, Django con el patrón MTV, Django REST Framework, y
+              despliegue con Docker y Kubernetes.
+            </p>
+          </div>
         </div>
       </section>
 
@@ -194,87 +267,144 @@
       <section class="section container" id="bitacora">
         <div class="section-head">
           <h2>Cuaderno</h2>
-          <span class="section-line"></span>
+          <span class="section-line" aria-hidden="true"></span>
         </div>
         <p class="section-intro">
-          Registro de aprendizaje semanal: temas, laboratorios y reflexión sobre
-          qué aprendí y cómo lo aprendí.
+          Registro de aprendizaje semanal: temas, laboratorios, pantallas reales
+          que desarrollé y reflexión sobre qué aprendí y cómo lo aprendí.
         </p>
         <div class="weeks-grid">
-          <a href="semanas/semana-01.html" class="week-card"
-            ><span class="week-num">01</span
-            ><span class="week-label">Semana 1</span></a
-          >
-          <a href="semanas/semana-02.html" class="week-card"
-            ><span class="week-num">02</span
-            ><span class="week-label">Semana 2</span></a
-          >
-          <a href="semanas/semana-03.html" class="week-card"
-            ><span class="week-num">03</span
-            ><span class="week-label">Semana 3</span></a
-          >
-          <a href="semanas/semana-04.html" class="week-card"
-            ><span class="week-num">04</span
-            ><span class="week-label">Semana 4</span></a
-          >
-          <a href="semanas/semana-05.html" class="week-card"
-            ><span class="week-num">05</span
-            ><span class="week-label">Semana 5</span></a
-          >
-          <a href="semanas/semana-06.html" class="week-card"
-            ><span class="week-num">06</span
-            ><span class="week-label">Semana 6</span></a
-          >
-          <a href="semanas/semana-07.html" class="week-card"
-            ><span class="week-num">07</span
-            ><span class="week-label">Semana 7</span></a
-          >
-          <a href="semanas/semana-09.html" class="week-card"
-            ><span class="week-num">09</span
-            ><span class="week-label">Semana 9</span></a
-          >
-          <a href="semanas/semana-10.html" class="week-card"
-            ><span class="week-num">10</span
-            ><span class="week-label">Semana 10</span></a
-          >
-          <a href="semanas/semana-11.html" class="week-card"
-            ><span class="week-num">11</span
-            ><span class="week-label">Semana 11</span></a
-          >
-          <a href="semanas/semana-12.html" class="week-card"
-            ><span class="week-num">12</span
-            ><span class="week-label">Semana 12</span></a
-          >
-          <a href="semanas/semana-13.html" class="week-card"
-            ><span class="week-num">13</span
-            ><span class="week-label">Semana 13</span></a
-          >
-          <a href="semanas/semana-14.html" class="week-card"
-            ><span class="week-num">14</span
-            ><span class="week-label">Semana 14</span></a
-          >
-          <a href="semanas/semana-15.html" class="week-card"
-            ><span class="week-num">15</span
-            ><span class="week-label">Semana 15</span></a
-          >
+          <a href="semanas/semana-01.html" class="week-card">
+            <span class="week-num">01</span>
+            <span class="week-label">Semana 1</span>
+            <span class="week-topic">Fundamentos web</span>
+          </a>
+          <a href="semanas/semana-02.html" class="week-card">
+            <span class="week-num">02</span>
+            <span class="week-label">Semana 2</span>
+            <span class="week-topic">Maquetación y accesibilidad</span>
+          </a>
+          <a href="semanas/semana-03.html" class="week-card">
+            <span class="week-num">03</span>
+            <span class="week-label">Semana 3</span>
+            <span class="week-topic">Frameworks CSS y Git Flow</span>
+          </a>
+          <a href="semanas/semana-04.html" class="week-card">
+            <span class="week-num">04</span>
+            <span class="week-label">Semana 4</span>
+            <span class="week-topic">JavaScript y Canvas</span>
+          </a>
+          <a href="semanas/semana-05.html" class="week-card">
+            <span class="week-num">05</span>
+            <span class="week-label">Semana 5</span>
+            <span class="week-topic">Ecosistema React</span>
+          </a>
+          <a href="semanas/semana-06.html" class="week-card">
+            <span class="week-num">06</span>
+            <span class="week-label">Semana 6</span>
+            <span class="week-topic">Router, APIs y formularios</span>
+          </a>
+          <a href="semanas/semana-07.html" class="week-card">
+            <span class="week-num">07</span>
+            <span class="week-label">Semana 7</span>
+            <span class="week-topic">React Hooks y estado</span>
+          </a>
+          <a href="semanas/semana-09.html" class="week-card">
+            <span class="week-num">09</span>
+            <span class="week-label">Semana 9</span>
+            <span class="week-topic">Backend con PHP y JSP</span>
+          </a>
+          <a href="semanas/semana-10.html" class="week-card">
+            <span class="week-num">10</span>
+            <span class="week-label">Semana 10</span>
+            <span class="week-topic">API REST con Node.js</span>
+          </a>
+          <a href="semanas/semana-11.html" class="week-card">
+            <span class="week-num">11</span>
+            <span class="week-label">Semana 11</span>
+            <span class="week-topic">Django y patrón MTV</span>
+          </a>
+          <a href="semanas/semana-12.html" class="week-card">
+            <span class="week-num">12</span>
+            <span class="week-label">Semana 12</span>
+            <span class="week-topic">Formularios y seguridad</span>
+          </a>
+          <a href="semanas/semana-13.html" class="week-card">
+            <span class="week-num">13</span>
+            <span class="week-label">Semana 13</span>
+            <span class="week-topic">Django REST Framework</span>
+          </a>
+          <a href="semanas/semana-14.html" class="week-card">
+            <span class="week-num">14</span>
+            <span class="week-label">Semana 14</span>
+            <span class="week-topic">Docker y Kubernetes</span>
+          </a>
+          <a href="semanas/semana-15.html" class="week-card">
+            <span class="week-num">15</span>
+            <span class="week-label">Semana 15</span>
+            <span class="week-topic">Triaje Digital · integrador</span>
+          </a>
         </div>
       </section>
 
-      <!-- ================= REFLEXIÓN ================= -->
+      <!-- ================= REFLEXIÓN (resumen) ================= -->
       <section class="section container" id="reflexion">
         <div class="section-head">
           <h2>Reflexión final</h2>
-          <span class="section-line"></span>
+          <span class="section-line" aria-hidden="true"></span>
         </div>
         <div class="reflection-card">
-          <span class="quote-mark">”</span>
-          <p>Reflexión final.</p>
+          <span class="quote-mark" aria-hidden="true">”</span>
+          <p>
+            Empecé el curso escribiendo HTML y CSS, y lo termino levantando un
+            sistema completo con su frontend, su API y sus contenedores. Lo que
+            más me llevo no es una tecnología concreta, sino entender cómo
+            encajan todas entre sí.
+          </p>
+          <div class="hero-actions" style="margin: 28px 0 0">
+            <a href="reflexion.html" class="btn btn-primary"
+              >Leer la reflexión completa <span class="arrow">↗</span></a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CTA / CONTACTO ================= -->
+      <section class="container cta" id="contacto">
+        <div class="cta-inner">
+          <div>
+            <p class="eyebrow">Hablemos</p>
+            <h2 style="margin: 10px 0 8px">¿Trabajamos juntos?</h2>
+            <p style="color: var(--muted); max-width: 46ch">
+              Escríbeme a mi correo institucional o revisa mis repositorios en
+              GitHub.
+            </p>
+          </div>
+          <div class="hero-actions" style="margin: 0">
+            <a
+              href="mailto:e_2021200768A@uncp.edu.pe"
+              class="btn btn-primary cta-contact"
+              style="color: var(--pink-ink)"
+              >e_2021200768A@uncp.edu.pe</a
+            >
+            <a
+              href="https://github.com/Ingrid-an"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-ghost"
+              >GitHub ↗</a
+            >
+          </div>
         </div>
       </section>
     </main>
 
     <footer class="footer">
       <div class="container footer-inner">
+        <span class="footer-note"
+          >Ingrid Ivette Andrade Egoavil · Desarrollo de Aplicaciones Web
+          (IS093A) · UNCP</span
+        >
         <a href="#inicio" class="to-top">Volver arriba ↑</a>
       </div>
     </footer>

@@ -22,9 +22,14 @@
         <a href="../index.html" class="logo" aria-label="Volver al inicio"
           >IA<span>.</span></a
         >
-        <a href="../index.html#bitacora" class="btn btn-ghost btn-sm"
-          >← Volver al Cuaderno</a
-        >
+        <div class="nav-actions">
+          <a href="../reflexion.html" class="btn btn-ghost btn-sm"
+            >Reflexión final</a
+          >
+          <a href="../index.html#bitacora" class="btn btn-primary btn-sm"
+            >← Volver al Cuaderno</a
+          >
+        </div>
       </nav>
     </header>
 
@@ -117,6 +122,59 @@
           </ul>
         </section>
 
+        <section class="log-block">
+          <h3>Proyectos y pantallas desarrolladas</h3>
+          <p style="color: var(--muted); margin-bottom: 18px">
+            <strong style="color: var(--text)">Velvetique Beauty, Centro Médico UNCP y TecnoAndes</strong>
+          </p>
+          <div class="screen-grid">
+            <article class="screen-card">
+              <h4>home.html</h4>
+              <p class="screen-path">velvetique_beauty/tienda/templates/tienda/home.html</p>
+              <p>Portada de la tienda de belleza, ruta raíz de la aplicación.</p>
+            </article>
+            <article class="screen-card">
+              <h4>catalogo.html</h4>
+              <p class="screen-path">velvetique_beauty/tienda/templates/tienda/catalogo.html</p>
+              <p>Catálogo de productos resuelto con CatalogoView.</p>
+            </article>
+            <article class="screen-card">
+              <h4>contacto.html</h4>
+              <p class="screen-path">velvetique_beauty/tienda/templates/tienda/contacto.html</p>
+              <p>Formulario de contacto con validación que guarda en el modelo ContactoMensaje.</p>
+            </article>
+            <article class="screen-card">
+              <h4>registro.html y login.html</h4>
+              <p class="screen-path">velvetique_beauty/tienda/templates/tienda/</p>
+              <p>Alta de usuario e inicio de sesión; el cierre se resuelve en la vista cerrar_sesion.</p>
+            </article>
+            <article class="screen-card">
+              <h4>panel.html</h4>
+              <p class="screen-path">velvetique_beauty/tienda/templates/tienda/panel.html</p>
+              <p>Panel privado accesible solo con sesión iniciada.</p>
+            </article>
+            <article class="screen-card">
+              <h4>gestion.html</h4>
+              <p class="screen-path">velvetique_beauty/tienda/templates/tienda/gestion.html</p>
+              <p>Alta de productos mediante ProductoCrearView, restringida por permisos.</p>
+            </article>
+            <article class="screen-card">
+              <h4>middleware.py</h4>
+              <p class="screen-path">velvetique_beauty/tienda/middleware.py</p>
+              <p>Middleware propio que intercepta cada petición y respuesta de la tienda.</p>
+            </article>
+            <article class="screen-card">
+              <h4>Centro Médico UNCP (Caso 2, grupal)</h4>
+              <p class="screen-path">Semana12_caso2/consultas/templates/consultas/</p>
+              <p>Once pantallas: home, login, agenda, mis_citas, historial, reportes, lista_pacientes y los formularios de paciente, cita, consulta y cancelación.</p>
+            </article>
+            <article class="screen-card">
+              <h4>TecnoAndes (Caso 3, grupal)</h4>
+              <p class="screen-path">Semana12_caso3/rrhh/templates/rrhh/</p>
+              <p>Control de asistencia y permisos: login, panel, asistencia y permiso sobre una plantilla base.</p>
+            </article>
+          </div>
+        </section>
         <!-- EVIDENCIAS: reemplaza las imágenes en img/ -->
         <section class="log-block">
           <h3>Evidencias</h3>

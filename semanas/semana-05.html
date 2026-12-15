@@ -22,9 +22,14 @@
         <a href="../index.html" class="logo" aria-label="Volver al inicio"
           >IA<span>.</span></a
         >
-        <a href="../index.html#bitacora" class="btn btn-ghost btn-sm"
-          >← Volver al Cuaderno</a
-        >
+        <div class="nav-actions">
+          <a href="../reflexion.html" class="btn btn-ghost btn-sm"
+            >Reflexión final</a
+          >
+          <a href="../index.html#bitacora" class="btn btn-primary btn-sm"
+            >← Volver al Cuaderno</a
+          >
+        </div>
       </nav>
     </header>
 
@@ -118,6 +123,44 @@
           </ul>
         </section>
 
+        <section class="log-block">
+          <h3>Proyectos y pantallas desarrolladas</h3>
+          <p style="color: var(--muted); margin-bottom: 18px">
+            <strong style="color: var(--text)">Refugio de Patitas · Laboratorio React</strong>
+          </p>
+          <div class="screen-grid">
+            <article class="screen-card">
+              <h4>App.jsx — raíz de la SPA</h4>
+              <p class="screen-path">refugio-patitas/src/App.jsx</p>
+              <p>Componente orquestador que compone el panel del refugio y pasa los datos por props.</p>
+            </article>
+            <article class="screen-card">
+              <h4>DashboardShelter.jsx</h4>
+              <p class="screen-path">refugio-patitas/src/components/DashboardShelter.jsx</p>
+              <p>Contenedor del panel: recibe children y distribuye las tarjetas de métricas y mascotas.</p>
+            </article>
+            <article class="screen-card">
+              <h4>PetCard.jsx</h4>
+              <p class="screen-path">refugio-patitas/src/components/PetCard.jsx</p>
+              <p>Tarjeta reutilizable de mascota, renderizada con .map() sobre el listado.</p>
+            </article>
+            <article class="screen-card">
+              <h4>MetricCard.jsx</h4>
+              <p class="screen-path">refugio-patitas/src/components/MetricCard.jsx</p>
+              <p>Tarjeta de métrica del refugio con estilos aislados por CSS Modules.</p>
+            </article>
+            <article class="screen-card">
+              <h4>CsrInfo.jsx</h4>
+              <p class="screen-path">refugio-patitas/src/components/CsrInfo.jsx</p>
+              <p>Bloque que documenta la validación del renderizado del lado del cliente.</p>
+            </article>
+            <article class="screen-card">
+              <h4>Laboratorio React — 5 ejercicios</h4>
+              <p class="screen-path">laboratorio-react/src/ejercicios/ejercicio1 … ejercicio5</p>
+              <p>Menú principal que abre cinco ejercicios: maquetación en 7 secciones, anidación en 4 niveles, props padre-hijo, comunicación entre hermanos y tabla de estudiantes.</p>
+            </article>
+          </div>
+        </section>
         <!-- EVIDENCIAS: reemplaza las imágenes en img/ -->
         <section class="log-block">
           <h3>Evidencias</h3>

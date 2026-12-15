@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Reflexión final del curso Desarrollo de Aplicaciones Web (IS093A) — Ingrid Ivette Andrade Egoavil, UNCP."
+    />
+    <title>Reflexión final · Ingrid Andrade</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <nav class="nav container">
+        <a href="index.html" class="logo" aria-label="Volver al inicio"
+          >IA<span>.</span></a
+        >
+        <div class="nav-actions">
+          <a href="index.html#bitacora" class="btn btn-ghost btn-sm"
+            >Cuaderno</a
+          >
+          <a href="index.html" class="btn btn-primary btn-sm"
+            >← Volver al inicio</a
+          >
+        </div>
+      </nav>
+    </header>
+
+    <main class="container section">
+      <div class="section-head">
+        <h1>Reflexión final del curso</h1>
+        <span class="section-line" aria-hidden="true"></span>
+      </div>
+
+      <article class="experience-card log-entry">
+        <p class="exp-place">
+          Desarrollo de Aplicaciones Web (IS093A) ·
+          <time datetime="2026-12">Diciembre 2026</time>
+        </p>
+
+        <!-- ============ 1. QUÉ APRENDÍ ============ -->
+        <section class="log-block">
+          <h3>¿Qué aprendí a lo largo del curso?</h3>
+          <p>
+            Empecé este curso sabiendo maquetar y lo termino entendiendo cómo se
+            sostiene una aplicación web completa. El recorrido tuvo una
+            dirección clara: primero aprendí a construir lo que el usuario ve,
+            después lo que ocurre en el servidor, y al final cómo se comunican y
+            se despliegan ambas partes.
+          </p>
+          <ul class="log-list" style="margin-top: 16px">
+            <li>
+              <strong>Fundamentos y maquetación:</strong> partí de la diferencia
+              entre frontend y backend, y de ahí al HTML semántico, la
+              accesibilidad con ARIA, y los layouts modernos con Grid y Flexbox.
+              Aprendí que un buen contraste y la navegación por teclado no son
+              un extra, sino parte del trabajo.
+            </li>
+            <li>
+              <strong>Interactividad:</strong> con JavaScript vanilla y la API
+              de Canvas descubrí que podía dar comportamiento a la interfaz sin
+              depender de ninguna librería, y que entender el DOM a fondo hace
+              más fácil todo lo que viene después.
+            </li>
+            <li>
+              <strong>React y el estado:</strong> el salto al ecosistema React
+              me cambió la forma de pensar. Pasé de manipular el DOM a describir
+              estados: props, children, enrutamiento del lado del cliente,
+              consumo de APIs y, sobre todo, los Hooks. Entender cuándo usar
+              <em>useReducer</em> en lugar de varios <em>useState</em>, o por
+              qué <em>useMemo</em> solo ayuda si realmente hay un cálculo caro,
+              fue uno de los aprendizajes que más me costó y más me sirve.
+            </li>
+            <li>
+              <strong>El lado del servidor:</strong> con PHP y JSP entendí por
+              fin qué significa que algo "se procese en el servidor", y por qué
+              la validación del cliente nunca basta. Fue el punto en el que el
+              backend dejó de ser una caja negra.
+            </li>
+            <li>
+              <strong>APIs REST:</strong> construí mi primera API completa con
+              Node.js, Express y MySQL, y después con Django REST Framework.
+              Aprendí a pensar en recursos y verbos HTTP, a serializar datos y a
+              documentar lo que expongo para que otra persona pueda consumirlo.
+            </li>
+            <li>
+              <strong>Django y el patrón MTV:</strong> trabajar con el ORM, las
+              vistas basadas en clases, la herencia de plantillas, los
+              formularios, el panel de administración, las sesiones y el control
+              de autenticación y permisos me dio una visión ordenada de cómo se
+              estructura una aplicación grande.
+            </li>
+            <li>
+              <strong>Despliegue y arquitectura:</strong> al final llegaron
+              Docker y Kubernetes. Contenerizar una aplicación, darle a cada
+              microservicio su propia base de datos, protegerlos con JWT y
+              escalarlos con réplicas me mostró que escribir el código es solo
+              una parte del trabajo: también hay que poder entregarlo.
+            </li>
+          </ul>
+        </section>
+
+        <!-- ============ 2. EVOLUCIÓN ============ -->
+        <section class="log-block">
+          <h3>Cómo evolucionaron mis habilidades</h3>
+          <p style="margin-bottom: 24px">
+            Mirando las quince semanas seguidas, la progresión se nota con
+            claridad. Cada bloque se apoyaba en el anterior.
+          </p>
+
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="tl-range">Semanas 01 — 04</span>
+              <h3>Construir lo visible</h3>
+              <p>
+                Pasé de ordenar etiquetas a maquetar con criterio: accesibilidad
+                validada con WAVE y Lighthouse, frameworks CSS conviviendo sin
+                pelearse, y JavaScript dándole vida a la página. Aquí también
+                aprendí a versionar mi trabajo con Git en lugar de guardar
+                copias de carpetas.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <span class="tl-range">Semanas 05 — 07</span>
+              <h3>Pensar en componentes</h3>
+              <p>
+                React me obligó a descomponer las interfaces en piezas
+                reutilizables y a razonar sobre el flujo de datos. En la
+                evaluación parcial trabajé un módulo completo de inventario en
+                TypeScript, con validaciones y persistencia, dentro de un
+                proyecto en equipo. Fue la primera vez que mi código tenía que
+                encajar con el de otras personas.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <span class="tl-range">Semanas 09 — 11</span>
+              <h3>Cruzar al backend</h3>
+              <p>
+                Procesar un formulario en PHP y en JSP, levantar una API con
+                Node.js y después estructurar una aplicación Django completa.
+                Dejé de ver el servidor como algo ajeno y empecé a diseñar
+                modelos, rutas y respuestas.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <span class="tl-range">Semanas 12 — 15</span>
+              <h3>Integrar y entregar</h3>
+              <p>
+                Seguridad, serialización avanzada, contenedores, orquestación y,
+                para cerrar, un proyecto integrador real: el sistema de Triaje
+                Digital, con su SPA en React, su API en Django y tres vistas
+                sincronizadas sobre una sola fuente de verdad. Ahí confluyó todo
+                lo anterior.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ 3. PARA QUÉ ME SIRVIÓ ============ -->
+        <section class="log-block">
+          <h3>¿Para qué me sirvió el curso?</h3>
+          <div class="experience-grid" style="margin-top: 6px">
+            <div class="panel-pink">
+              <p class="eyebrow" style="color: rgba(42, 16, 25, 0.62)">
+                A nivel profesional
+              </p>
+              <h3 style="margin: 8px 0 12px">Un frontend que entiende todo</h3>
+              <p>
+                Mi perfil es frontend, y eso no cambió. Lo que cambió es que
+                ahora entiendo qué hay del otro lado. Cuando consumo una API
+                sé cómo fue construida, por qué un endpoint está paginado o por
+                qué me piden un token. Eso me vuelve una interlocutora mucho más
+                útil en un equipo, y ya lo estoy aplicando en el sistema
+                académico del CEID.
+              </p>
+            </div>
+            <div class="panel-cream">
+              <p class="eyebrow" style="color: rgba(36, 29, 18, 0.62)">
+                A nivel personal
+              </p>
+              <h3 style="margin: 8px 0 12px">Tolerancia al problema difícil</h3>
+              <p>
+                Hubo semanas en las que algo no funcionaba y no sabía por dónde
+                empezar. Aprendí a leer el error completo, a aislar el problema
+                y a buscar en la documentación antes que en un foro. Esa
+                paciencia ordenada me sirve dentro y fuera de la programación.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ 4. TRABAJO COLABORATIVO ============ -->
+        <section class="log-block">
+          <h3>El trabajo colaborativo</h3>
+          <p>
+            Una parte importante del curso no fue técnica sino de convivencia
+            con el código de otras personas.
+          </p>
+          <ul class="log-list" style="margin-top: 16px">
+            <li>
+              <strong>Git Flow:</strong> trabajar en ramas por integrante en
+              lugar de todos sobre la misma dejó de ser una formalidad cuando
+              entendí que es lo que evita pisar el trabajo del otro.
+            </li>
+            <li>
+              <strong>Pull Requests y Code Review:</strong> abrir un PR me
+              enseñó a explicar mis cambios, y revisar los ajenos me enseñó a
+              leer código que no escribí yo. Las dos cosas me costaron al
+              principio.
+            </li>
+            <li>
+              <strong>Resolver conflictos:</strong> aprendí a hacer commit antes
+              del pull, a crear una rama de respaldo y a deshacer con
+              <em>git merge --abort</em> o <em>git reset --hard ORIG_HEAD</em>
+              en vez de entrar en pánico.
+            </li>
+            <li>
+              <strong>Repartir sin fragmentar:</strong> en los proyectos
+              grupales —el portal de eventos, el Centro Médico UNCP, el
+              ecosistema de microservicios y el Triaje Digital con Josue—
+              aprendí que dividir tareas exige antes acordar los contratos: qué
+              devuelve cada endpoint, cómo se llaman los campos, qué pasa si
+              falla.
+            </li>
+          </ul>
+        </section>
+
+        <!-- ============ 5. CONCLUSIÓN ============ -->
+        <section class="log-block">
+          <h3>Conclusión: el stack como un solo sistema</h3>
+          <p>
+            Durante buena parte del curso viví el frontend y el backend como dos
+            mundos separados. La Semana 15 deshizo esa idea. En el Triaje
+            Digital, el nivel de triaje que la enfermera registra en el panel
+            determina el orden de la cola que calcula el servidor, y esa cola es
+            la que aparece segundos después en la pantalla de la sala de espera
+            y en el dashboard. Un solo dato atravesando tres vistas, una API y
+            una base de datos.
+          </p>
+          <p style="margin-top: 14px">
+            Ahí entendí que "fullstack" no es saber muchas tecnologías sueltas,
+            sino entender el recorrido completo de un dato: desde el formulario
+            donde se escribe, pasando por la validación del cliente y la del
+            servidor, el modelo que lo guarda, la API que lo expone y la
+            interfaz que lo muestra. Cada semana del curso fue una pieza de ese
+            recorrido, y solo al final se vio el dibujo entero.
+          </p>
+          <p style="margin-top: 14px">
+            Me queda mucho por aprender —el despliegue en producción, las
+            pruebas automatizadas, el rendimiento a escala—, pero ahora sé dónde
+            ubicar cada cosa nueva que estudie. Ese mapa es lo más valioso que
+            me llevo del curso.
+          </p>
+
+          <div class="chip-row" style="margin-top: 24px">
+            <span class="chip chip-pink">HTML · CSS · Accesibilidad</span>
+            <span class="chip chip-pink">JavaScript · React · TypeScript</span>
+            <span class="chip chip-cream">PHP · JSP · Node.js</span>
+            <span class="chip chip-cream">Django · DRF</span>
+            <span class="chip">MySQL · SQLite · PostgreSQL</span>
+            <span class="chip">Docker · Kubernetes</span>
+            <span class="chip">Git · GitHub</span>
+          </div>
+        </section>
+      </article>
+
+      <div class="hero-actions" style="margin-top: 34px">
+        <a href="index.html#bitacora" class="btn btn-primary"
+          >Ver las 15 semanas <span class="arrow">↗</span></a
+        >
+        <a href="index.html" class="btn btn-ghost">Volver al inicio</a>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span class="footer-note"
+          >Ingrid Ivette Andrade Egoavil · Desarrollo de Aplicaciones Web
+          (IS093A) · UNCP</span
+        >
+        <a href="index.html" class="to-top">Volver al inicio ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>

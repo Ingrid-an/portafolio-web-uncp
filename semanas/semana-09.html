@@ -22,9 +22,14 @@
         <a href="../index.html" class="logo" aria-label="Volver al inicio"
           >IA<span>.</span></a
         >
-        <a href="../index.html#bitacora" class="btn btn-ghost btn-sm"
-          >← Volver al Cuaderno</a
-        >
+        <div class="nav-actions">
+          <a href="../reflexion.html" class="btn btn-ghost btn-sm"
+            >Reflexión final</a
+          >
+          <a href="../index.html#bitacora" class="btn btn-primary btn-sm"
+            >← Volver al Cuaderno</a
+          >
+        </div>
       </nav>
     </header>
 
@@ -122,6 +127,49 @@
           </ul>
         </section>
 
+        <section class="log-block">
+          <h3>Proyectos y pantallas desarrolladas</h3>
+          <p style="color: var(--muted); margin-bottom: 18px">
+            <strong style="color: var(--text)">Laboratorio 09 — Registro en PHP y en JSP</strong>
+          </p>
+          <div class="screen-grid">
+            <article class="screen-card">
+              <h4>Formulario PHP</h4>
+              <p class="screen-path">lab09-backend/lab09_php/index (1).html</p>
+              <p>Formulario de registro de estudiante con los campos nombre, correo y edad, enviado por POST.</p>
+            </article>
+            <article class="screen-card">
+              <h4>Procesador PHP</h4>
+              <p class="screen-path">lab09-backend/lab09_php/procesar.php</p>
+              <p>Recibe los datos con $_POST, los valida, abre sesión con session_start() y los escapa con htmlspecialchars antes de mostrarlos.</p>
+            </article>
+            <article class="screen-card">
+              <h4>Configuracion PHP</h4>
+              <p class="screen-path">lab09-backend/lab09_php/config.php</p>
+              <p>Parámetros compartidos del laboratorio PHP.</p>
+            </article>
+            <article class="screen-card">
+              <h4>Formulario JSP</h4>
+              <p class="screen-path">lab09-backend/lab09_jsp/index.jsp</p>
+              <p>Mismo formulario resuelto en el entorno Java sobre Tomcat.</p>
+            </article>
+            <article class="screen-card">
+              <h4>Procesador JSP</h4>
+              <p class="screen-path">lab09-backend/lab09_jsp/procesar.jsp</p>
+              <p>Lee los parámetros con request.getParameter() y arma la página de resultado en el servidor.</p>
+            </article>
+            <article class="screen-card">
+              <h4>Grupal — Registro de contacto PHP</h4>
+              <p class="screen-path">lab09-grupal/php-app/index.html y registro.php</p>
+              <p>Versión en equipo del sistema de registro de contacto sobre XAMPP.</p>
+            </article>
+            <article class="screen-card">
+              <h4>Grupal — Registro de contacto JSP</h4>
+              <p class="screen-path">lab09-grupal/jsp-app/index.jsp y registro-scriptlet.jsp</p>
+              <p>Misma funcionalidad con scriptlets JSP y descriptor web.xml sobre Tomcat.</p>
+            </article>
+          </div>
+        </section>
         <!-- EVIDENCIAS: reemplaza las imágenes en img/ -->
         <section class="log-block">
           <h3>Evidencias</h3>

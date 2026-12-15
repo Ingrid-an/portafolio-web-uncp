@@ -22,9 +22,14 @@
         <a href="../index.html" class="logo" aria-label="Volver al inicio"
           >IA<span>.</span></a
         >
-        <a href="../index.html#bitacora" class="btn btn-ghost btn-sm"
-          >← Volver al Cuaderno</a
-        >
+        <div class="nav-actions">
+          <a href="../reflexion.html" class="btn btn-ghost btn-sm"
+            >Reflexión final</a
+          >
+          <a href="../index.html#bitacora" class="btn btn-primary btn-sm"
+            >← Volver al Cuaderno</a
+          >
+        </div>
       </nav>
     </header>
 
@@ -118,6 +123,44 @@
           </ul>
         </section>
 
+        <section class="log-block">
+          <h3>Proyectos y pantallas desarrolladas</h3>
+          <p style="color: var(--muted); margin-bottom: 18px">
+            <strong style="color: var(--text)">Amazon Electronic Store y Vivero Raíces Verdes</strong>
+          </p>
+          <div class="screen-grid">
+            <article class="screen-card">
+              <h4>base.html — plantilla madre</h4>
+              <p class="screen-path">catalogo_productos/catalogo/templates/catalogo/base.html</p>
+              <p>Plantilla base con los bloques que heredan las demás páginas del catálogo.</p>
+            </article>
+            <article class="screen-card">
+              <h4>home.html</h4>
+              <p class="screen-path">catalogo_productos/catalogo/templates/catalogo/home.html</p>
+              <p>Portada del catálogo, resuelta con una vista basada en función (FBV).</p>
+            </article>
+            <article class="screen-card">
+              <h4>catalogo.html</h4>
+              <p class="screen-path">catalogo_productos/catalogo/templates/catalogo/catalogo.html</p>
+              <p>Listado de productos tecnológicos, resuelto con ProductoListView, una vista basada en clase (CBV).</p>
+            </article>
+            <article class="screen-card">
+              <h4>Rutas con nombre</h4>
+              <p class="screen-path">catalogo_productos/catalogo/urls.py</p>
+              <p>Dos rutas con namespace «catalogo» y nombres home y catalogo para la reversibilidad de URLs.</p>
+            </article>
+            <article class="screen-card">
+              <h4>Vivero Raíces Verdes — home y catálogo</h4>
+              <p class="screen-path">vivero_project/catalogo/templates/catalogo/</p>
+              <p>Segunda aplicación Django de la semana, con su propia plantilla base, home y catálogo.</p>
+            </article>
+            <article class="screen-card">
+              <h4>Vivero — formulario y borrado</h4>
+              <p class="screen-path">vivero_project/catalogo/templates/catalogo/planta_form.html</p>
+              <p>Alta y edición de plantas y su pantalla de confirmación de borrado.</p>
+            </article>
+          </div>
+        </section>
         <!-- EVIDENCIAS: reemplaza las imágenes en img/ -->
         <section class="log-block">
           <h3>Evidencias</h3>

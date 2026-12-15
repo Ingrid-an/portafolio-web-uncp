@@ -22,9 +22,14 @@
         <a href="../index.html" class="logo" aria-label="Volver al inicio"
           >IA<span>.</span></a
         >
-        <a href="../index.html#bitacora" class="btn btn-ghost btn-sm"
-          >← Volver al Cuaderno</a
-        >
+        <div class="nav-actions">
+          <a href="../reflexion.html" class="btn btn-ghost btn-sm"
+            >Reflexión final</a
+          >
+          <a href="../index.html#bitacora" class="btn btn-primary btn-sm"
+            >← Volver al Cuaderno</a
+          >
+        </div>
       </nav>
     </header>
 
@@ -126,6 +131,54 @@
           </ul>
         </section>
 
+        <section class="log-block">
+          <h3>Proyectos y pantallas desarrolladas</h3>
+          <p style="color: var(--muted); margin-bottom: 18px">
+            <strong style="color: var(--text)">Servicio de productos y ecosistema CineMax</strong>
+          </p>
+          <div class="screen-grid">
+            <article class="screen-card">
+              <h4>Health check</h4>
+              <p class="screen-path">Semana14/api/health.py</p>
+              <p>Endpoint /health/ que consulta la base de datos y responde 200 si conecta o 503 si no; lo usan el HEALTHCHECK de Docker y las probes.</p>
+            </article>
+            <article class="screen-card">
+              <h4>API de productos</h4>
+              <p class="screen-path">Semana14/api/urls.py y views.py</p>
+              <p>ProductViewSet registrado en un DefaultRouter bajo la ruta /products.</p>
+            </article>
+            <article class="screen-card">
+              <h4>Dockerfile</h4>
+              <p class="screen-path">Semana14/Dockerfile</p>
+              <p>Imagen de la aplicación Django contenerizada.</p>
+            </article>
+            <article class="screen-card">
+              <h4>docker-compose.yml</h4>
+              <p class="screen-path">Semana14/docker-compose.yml</p>
+              <p>Levanta juntos el servicio Django y su base de datos PostgreSQL.</p>
+            </article>
+            <article class="screen-card">
+              <h4>Catálogo CineMax</h4>
+              <p class="screen-path">Semana_14_grupal/catalog-service/catalog/templates/index.html</p>
+              <p>Interfaz «CineMax · Catálogo» del catálogo de películas, protegida por JWT.</p>
+            </article>
+            <article class="screen-card">
+              <h4>auth-service</h4>
+              <p class="screen-path">Semana_14_grupal/auth-service/</p>
+              <p>Microservicio independiente que emite los tokens JWT, con su propia base PostgreSQL.</p>
+            </article>
+            <article class="screen-card">
+              <h4>catalog-service</h4>
+              <p class="screen-path">Semana_14_grupal/catalog-service/</p>
+              <p>Microservicio de catálogo que valida el JWT emitido por auth-service.</p>
+            </article>
+            <article class="screen-card">
+              <h4>Manifests de Kubernetes</h4>
+              <p class="screen-path">Semana_14_grupal/k8s/</p>
+              <p>Deployment, Service, Ingress, ConfigMap, Secret y probes para Minikube o k3s.</p>
+            </article>
+          </div>
+        </section>
         <!-- EVIDENCIAS: reemplaza las imágenes en img/ -->
         <section class="log-block">
           <h3>Evidencias</h3>

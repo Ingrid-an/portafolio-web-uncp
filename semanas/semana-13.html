@@ -22,9 +22,14 @@
         <a href="../index.html" class="logo" aria-label="Volver al inicio"
           >IA<span>.</span></a
         >
-        <a href="../index.html#bitacora" class="btn btn-ghost btn-sm"
-          >← Volver al Cuaderno</a
-        >
+        <div class="nav-actions">
+          <a href="../reflexion.html" class="btn btn-ghost btn-sm"
+            >Reflexión final</a
+          >
+          <a href="../index.html#bitacora" class="btn btn-primary btn-sm"
+            >← Volver al Cuaderno</a
+          >
+        </div>
       </nav>
     </header>
 
@@ -126,6 +131,49 @@
           </ul>
         </section>
 
+        <section class="log-block">
+          <h3>Proyectos y pantallas desarrolladas</h3>
+          <p style="color: var(--muted); margin-bottom: 18px">
+            <strong style="color: var(--text)">API Biblioteca Central UNCP y TecnoMarket Perú</strong>
+          </p>
+          <div class="screen-grid">
+            <article class="screen-card">
+              <h4>Interfaz del catálogo de biblioteca</h4>
+              <p class="screen-path">Caso1_Biblioteca/caso1_biblioteca/biblioteca/templates/index.html</p>
+              <p>Página «Biblioteca Central UNCP» que consume la API y pinta el catálogo de libros.</p>
+            </article>
+            <article class="screen-card">
+              <h4>ViewSets y acciones</h4>
+              <p class="screen-path">Caso1_Biblioteca/caso1_biblioteca/biblioteca/views.py</p>
+              <p>Tres ViewSets con acciones propias: devolver, vencidos, disponibles y perfil.</p>
+            </article>
+            <article class="screen-card">
+              <h4>Serializers</h4>
+              <p class="screen-path">Caso1_Biblioteca/caso1_biblioteca/biblioteca/serializers.py</p>
+              <p>Autor anidado, campo calculado «disponible», enlaces HATEOAS y validaciones.</p>
+            </article>
+            <article class="screen-card">
+              <h4>Modelos</h4>
+              <p class="screen-path">Caso1_Biblioteca/caso1_biblioteca/biblioteca/models.py</p>
+              <p>Autor, Libro, PerfilUsuario y Préstamo.</p>
+            </article>
+            <article class="screen-card">
+              <h4>Interfaz de TecnoMarket</h4>
+              <p class="screen-path">Caso2_Ecommerce/caso2_ecommerce/tienda/templates/index.html</p>
+              <p>Pantalla «Catálogo de productos» en JavaScript puro con fetch, que consume la API del e-commerce.</p>
+            </article>
+            <article class="screen-card">
+              <h4>API del e-commerce</h4>
+              <p class="screen-path">Caso2_Ecommerce/caso2_ecommerce/tienda/</p>
+              <p>ViewSets con @action, permisos, filtros, paginación y throttling.</p>
+            </article>
+            <article class="screen-card">
+              <h4>API Biblioteca (versión individual)</h4>
+              <p class="screen-path">biblioteca_api/catalogo/urls.py</p>
+              <p>Segunda versión de la API de catálogo con router de DRF, paginación y HATEOAS.</p>
+            </article>
+          </div>
+        </section>
         <!-- EVIDENCIAS: reemplaza las imágenes en img/ -->
         <section class="log-block">
           <h3>Evidencias</h3>

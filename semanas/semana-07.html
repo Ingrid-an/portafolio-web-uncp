@@ -22,9 +22,14 @@
         <a href="../index.html" class="logo" aria-label="Volver al inicio"
           >IA<span>.</span></a
         >
-        <a href="../index.html#bitacora" class="btn btn-ghost btn-sm"
-          >← Volver al Cuaderno</a
-        >
+        <div class="nav-actions">
+          <a href="../reflexion.html" class="btn btn-ghost btn-sm"
+            >Reflexión final</a
+          >
+          <a href="../index.html#bitacora" class="btn btn-primary btn-sm"
+            >← Volver al Cuaderno</a
+          >
+        </div>
       </nav>
     </header>
 
@@ -160,6 +165,54 @@
           </ul>
         </section>
 
+        <section class="log-block">
+          <h3>Proyectos y pantallas desarrolladas</h3>
+          <p style="color: var(--muted); margin-bottom: 18px">
+            <strong style="color: var(--text)">Biblioteca Universitaria, SoundWave y Dashboard de tareas</strong>
+          </p>
+          <div class="screen-grid">
+            <article class="screen-card">
+              <h4>Inventario.tsx — módulo que desarrollé</h4>
+              <p class="screen-path">biblioteca-universitaria/src/pages/Inventario.tsx</p>
+              <p>Gestión de categorías y libros: CRUD con validaciones de ISBN y stock, buscador y persistencia en LocalStorage.</p>
+            </article>
+            <article class="screen-card">
+              <h4>Prestamos.tsx</h4>
+              <p class="screen-path">biblioteca-universitaria/src/pages/Prestamos.tsx</p>
+              <p>Módulo de préstamos que consume la función actualizarStock() del inventario.</p>
+            </article>
+            <article class="screen-card">
+              <h4>Usuarios.tsx e Historial.tsx</h4>
+              <p class="screen-path">biblioteca-universitaria/src/pages/</p>
+              <p>Registro de usuarios de la biblioteca e historial de movimientos.</p>
+            </article>
+            <article class="screen-card">
+              <h4>Comprobante.tsx</h4>
+              <p class="screen-path">biblioteca-universitaria/src/pages/Comprobante.tsx</p>
+              <p>Pantalla de comprobante del préstamo realizado.</p>
+            </article>
+            <article class="screen-card">
+              <h4>FormFields.tsx</h4>
+              <p class="screen-path">biblioteca-universitaria/src/components/FormFields.tsx</p>
+              <p>Campos reutilizables InputField, SelectField y TextAreaField usados en todo el sistema.</p>
+            </article>
+            <article class="screen-card">
+              <h4>SoundWave — Reproductor y Catalogo</h4>
+              <p class="screen-path">soundwave/src/sections/</p>
+              <p>Cuatro secciones: Reproductor (useReducer + useRef), Novedades desde API (useEffect), Catálogo con buscador (useMemo) y Artistas.</p>
+            </article>
+            <article class="screen-card">
+              <h4>SoundWave — useFetch y ThemeContext</h4>
+              <p class="screen-path">soundwave/src/hooks/useFetch.js</p>
+              <p>Hook propio de peticiones y contexto de tema Modo Estudio / Concierto.</p>
+            </article>
+            <article class="screen-card">
+              <h4>Dashboard de tareas</h4>
+              <p class="screen-path">dashboard-tareas/src/</p>
+              <p>Dashboard con StatCard de KPIs, Charts de dona y barras, TaskList y los hooks useTasksReducer y useLocalStorage.</p>
+            </article>
+          </div>
+        </section>
         <!-- EVIDENCIAS: repositorios reales + placeholders de capturas -->
         <section class="log-block">
           <h3>Evidencias</h3>

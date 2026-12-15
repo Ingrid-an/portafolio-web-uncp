@@ -22,9 +22,14 @@
         <a href="../index.html" class="logo" aria-label="Volver al inicio"
           >IA<span>.</span></a
         >
-        <a href="../index.html#bitacora" class="btn btn-ghost btn-sm"
-          >← Volver al Cuaderno</a
-        >
+        <div class="nav-actions">
+          <a href="../reflexion.html" class="btn btn-ghost btn-sm"
+            >Reflexión final</a
+          >
+          <a href="../index.html#bitacora" class="btn btn-primary btn-sm"
+            >← Volver al Cuaderno</a
+          >
+        </div>
       </nav>
     </header>
 
@@ -130,6 +135,54 @@
           </ul>
         </section>
 
+        <section class="log-block">
+          <h3>Proyectos y pantallas desarrolladas</h3>
+          <p style="color: var(--muted); margin-bottom: 18px">
+            <strong style="color: var(--text)">Catálogo de Películas · SPA con React Router</strong>
+          </p>
+          <div class="screen-grid">
+            <article class="screen-card">
+              <h4>Home.jsx</h4>
+              <p class="screen-path">catalogo-peliculas/src/pages/Home.jsx</p>
+              <p>Vista de inicio de la SPA, primera ruta del enrutador.</p>
+            </article>
+            <article class="screen-card">
+              <h4>List.jsx</h4>
+              <p class="screen-path">catalogo-peliculas/src/pages/List.jsx</p>
+              <p>Listado de películas que consume la API con Axios y maneja los estados de carga, éxito y error.</p>
+            </article>
+            <article class="screen-card">
+              <h4>Form.jsx</h4>
+              <p class="screen-path">catalogo-peliculas/src/pages/Form.jsx</p>
+              <p>Formulario controlado con useState y manejo de onChange / onSubmit.</p>
+            </article>
+            <article class="screen-card">
+              <h4>About.jsx</h4>
+              <p class="screen-path">catalogo-peliculas/src/pages/About.jsx</p>
+              <p>Página informativa del proyecto.</p>
+            </article>
+            <article class="screen-card">
+              <h4>NotFound.jsx</h4>
+              <p class="screen-path">catalogo-peliculas/src/pages/NotFound.jsx</p>
+              <p>Ruta comodín 404 para direcciones que no existen.</p>
+            </article>
+            <article class="screen-card">
+              <h4>Navbar.jsx y MovieCard.jsx</h4>
+              <p class="screen-path">catalogo-peliculas/src/components/</p>
+              <p>Barra de navegación con NavLink y clases activas, y tarjeta de película reutilizable.</p>
+            </article>
+            <article class="screen-card">
+              <h4>LoadingSpinner.jsx y ErrorMessage.jsx</h4>
+              <p class="screen-path">catalogo-peliculas/src/components/</p>
+              <p>Componentes de estado para la carga y los errores de la petición.</p>
+            </article>
+            <article class="screen-card">
+              <h4>api.js</h4>
+              <p class="screen-path">catalogo-peliculas/src/services/api.js</p>
+              <p>Capa de servicio que centraliza las llamadas HTTP con Axios.</p>
+            </article>
+          </div>
+        </section>
         <!-- EVIDENCIAS: reemplaza las imágenes en img/ -->
         <section class="log-block">
           <h3>Evidencias</h3>

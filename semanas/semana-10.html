@@ -22,9 +22,14 @@
         <a href="../index.html" class="logo" aria-label="Volver al inicio"
           >IA<span>.</span></a
         >
-        <a href="../index.html#bitacora" class="btn btn-ghost btn-sm"
-          >← Volver al Cuaderno</a
-        >
+        <div class="nav-actions">
+          <a href="../reflexion.html" class="btn btn-ghost btn-sm"
+            >Reflexión final</a
+          >
+          <a href="../index.html#bitacora" class="btn btn-primary btn-sm"
+            >← Volver al Cuaderno</a
+          >
+        </div>
       </nav>
     </header>
 
@@ -114,6 +119,49 @@
           </ul>
         </section>
 
+        <section class="log-block">
+          <h3>Proyectos y pantallas desarrolladas</h3>
+          <p style="color: var(--muted); margin-bottom: 18px">
+            <strong style="color: var(--text)">API REST Cafetería Aroma</strong>
+          </p>
+          <div class="screen-grid">
+            <article class="screen-card">
+              <h4>Interfaz web de gestión</h4>
+              <p class="screen-path">api-cafeteria/public/index.html</p>
+              <p>Pantalla «Cafetería Aroma» con el formulario «Agregar bebida» y la tabla «Bebidas registradas» que consume la API.</p>
+            </article>
+            <article class="screen-card">
+              <h4>Logica del cliente</h4>
+              <p class="screen-path">api-cafeteria/public/app.js</p>
+              <p>JavaScript que llama a los endpoints y refresca la tabla tras cada operación.</p>
+            </article>
+            <article class="screen-card">
+              <h4>Rutas del recurso</h4>
+              <p class="screen-path">api-cafeteria/src/routes/bebidasRoutes.js</p>
+              <p>Las cinco rutas del CRUD: GET /api/bebidas, GET /:id, POST, PUT /:id y DELETE /:id.</p>
+            </article>
+            <article class="screen-card">
+              <h4>Controlador</h4>
+              <p class="screen-path">api-cafeteria/src/controllers/bebidasController.js</p>
+              <p>Funciones listarBebidas, obtenerBebida, crearBebida, actualizarBebida y eliminarBebida.</p>
+            </article>
+            <article class="screen-card">
+              <h4>Conexión a MySQL</h4>
+              <p class="screen-path">api-cafeteria/src/config/db.js</p>
+              <p>Configuración del acceso a la base de datos del proyecto.</p>
+            </article>
+            <article class="screen-card">
+              <h4>Esquema de la base</h4>
+              <p class="screen-path">api-cafeteria/database.sql</p>
+              <p>Script de creación de la tabla de bebidas.</p>
+            </article>
+            <article class="screen-card">
+              <h4>Pruebas de endpoints</h4>
+              <p class="screen-path">api-cafeteria/pruebas.rest</p>
+              <p>Colección de peticiones para probar las cinco operaciones del CRUD.</p>
+            </article>
+          </div>
+        </section>
         <!-- EVIDENCIAS: reemplaza las imágenes en img/ -->
         <section class="log-block">
           <h3>Evidencias</h3>

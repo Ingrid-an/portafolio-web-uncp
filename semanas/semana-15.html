@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Bitácora Semana 15 — [por completar]. Ingrid Andrade."
+      content="Bitácora Semana 15 — Triaje Digital: gestión inteligente de colas, proyecto integrador fullstack. Ingrid Andrade."
     />
     <title>Semana 15 · Cuaderno | Ingrid Andrade</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -22,15 +22,20 @@
         <a href="../index.html" class="logo" aria-label="Volver al inicio"
           >IA<span>.</span></a
         >
-        <a href="../index.html#bitacora" class="btn btn-ghost btn-sm"
-          >← Volver al Cuaderno</a
-        >
+        <div class="nav-actions">
+          <a href="../reflexion.html" class="btn btn-ghost btn-sm"
+            >Reflexión final</a
+          >
+          <a href="../index.html#bitacora" class="btn btn-primary btn-sm"
+            >← Volver al Cuaderno</a
+          >
+        </div>
       </nav>
     </header>
 
     <main class="container section">
       <div class="section-head">
-        <h1>Semana 15: [por completar]</h1>
+        <h1>Semana 15: Triaje Digital — Gestión Inteligente de Colas</h1>
         <span class="section-line" aria-hidden="true"></span>
       </div>
 
@@ -42,49 +47,144 @@
 
         <section class="log-block">
           <h3>Temas tratados</h3>
-          <p>[por completar]</p>
+          <p>
+            Proyecto integrador fullstack de cierre del curso: arquitectura
+            cliente-servidor desacoplada mediante una <em>API REST</em>,
+            priorización por lógica de negocio, validación en dos barreras,
+            sincronización en tiempo real por <em>polling</em> y un dashboard
+            con indicadores de gestión (<em>KPIs</em>).
+          </p>
         </section>
 
         <section class="log-block">
           <h3>¿Qué aprendí?</h3>
           <ul class="log-list">
-            <li><strong>[por completar]:</strong> [por completar]</li>
-            <li><strong>[por completar]:</strong> [por completar]</li>
-            <li><strong>[por completar]:</strong> [por completar]</li>
+            <li>
+              <strong>Integrar todo el stack en un proyecto real:</strong> una
+              SPA de <em>React 19 + Vite</em> en el frontend y
+              <em>Django 6 + DRF</em> en el backend, con <em>SQLite</em> como
+              única fuente de verdad para las tres vistas.
+            </li>
+            <li>
+              <strong>Priorización por lógica de negocio:</strong> diseñar una
+              cola que se ordena por nivel de triaje clínico (I–V) y no por
+              hora de llegada, de modo que la urgencia manda sobre el orden de
+              llegada.
+            </li>
+            <li>
+              <strong>Validación en dos barreras:</strong> comprobar los datos
+              primero en el formulario y otra vez en el servidor, porque la
+              validación del cliente es comodidad y la del servidor es la que
+              realmente protege los datos.
+            </li>
+            <li>
+              <strong>Sincronización por polling:</strong> mantener tres vistas
+              distintas coherentes entre sí consultando el backend cada 3–5
+              segundos.
+            </li>
+            <li>
+              <strong>Puntaje de prioridad:</strong> calcular un valor que
+              combina el nivel de triaje con la espera acumulada para decidir a
+              quién se llama primero.
+            </li>
+            <li>
+              <strong>Indicadores de gestión:</strong> medir el servicio con
+              KPIs y sostener una espera promedio menor o igual a 30 minutos.
+            </li>
           </ul>
         </section>
 
         <section class="log-block">
           <h3>Laboratorio / Práctica</h3>
           <ul class="log-list">
-            <li><strong>Práctica Individual:</strong> [por completar]</li>
-            <li><strong>Práctica Grupal:</strong> [por completar]</li>
+            <li>
+              <strong>Proyecto integrador — "Triaje Digital · Centro de Salud
+              Huancayo" (Caso de estudio CASO-02):</strong>
+              desarrollado junto a Josue Kennedy Yaranga Ruiz. Tres vistas
+              montadas sobre un solo backend.
+            </li>
+            <li>
+              <strong>Pantalla Pública:</strong> sala de espera que muestra al
+              paciente llamado, con anuncio por voz, y se actualiza cada 3
+              segundos.
+            </li>
+            <li>
+              <strong>Panel de Enfermería:</strong> registro del paciente,
+              asignación del nivel de triaje, llamado y cierre de la atención
+              por consultorio.
+            </li>
+            <li>
+              <strong>Dashboard:</strong> KPIs, estado de los consultorios,
+              gráficas y exportación a PDF.
+            </li>
+            <li>
+              <strong>Flujo en 4 pasos:</strong> admisión y validación →
+              triaje clínico → puntaje y cola → llamado y pantalla.
+            </li>
+            <li>
+              <strong>Estados del paciente:</strong>
+              <em>WAITING_TRIAGE</em> → <em>IN_QUEUE</em> →
+              <em>IN_CONSULTORIO</em> → <em>ATTENDED</em>.
+            </li>
           </ul>
         </section>
 
         <section class="log-block">
           <h3>Herramientas y Validaciones</h3>
           <ul class="log-list">
-            <li><strong>Herramientas:</strong> [por completar]</li>
-            <li><strong>Validación:</strong> [por completar]</li>
+            <li><strong>React 19</strong> y <strong>Vite</strong> en el frontend.</li>
+            <li>
+              <strong>Django 6</strong> y <strong>Django REST Framework</strong>
+              en el backend.
+            </li>
+            <li><strong>SQLite</strong> como única fuente de verdad.</li>
+            <li>
+              <strong>API REST</strong> y <strong>polling HTTP</strong> para
+              comunicar y sincronizar las tres vistas.
+            </li>
+            <li>
+              <strong>Validación en dos barreras:</strong> comprobación en el
+              cliente y en el servidor.
+            </li>
           </ul>
         </section>
 
+        <section class="log-block">
+          <h3>Proyectos y pantallas desarrolladas</h3>
+          <p style="color: var(--muted); margin-bottom: 18px">
+            <strong style="color: var(--text)">Triaje Digital — Centro de Salud Huancayo</strong>
+          </p>
+          <p class="note-missing">
+            <span><strong>Pendiente de subir:</strong> No encontré la carpeta de código de este proyecto en el workspace (solo están el guion y la presentación de la exposición). Súbela y la enlazo aqui.</span>
+          </p>
+        </section>
         <!-- EVIDENCIAS: reemplaza las imágenes en img/ -->
         <section class="log-block">
           <h3>Evidencias</h3>
           <div class="log-gallery">
             <figure>
-              <img src="img/s15-1.png" alt="[por completar]" loading="lazy" />
-              <figcaption>[por completar]</figcaption>
+              <img
+                src="img/s15-pantalla-publica.png"
+                alt="Pantalla pública de la sala de espera"
+                loading="lazy"
+              />
+              <figcaption>Pantalla Pública — sala de espera</figcaption>
             </figure>
             <figure>
-              <img src="img/s15-2.png" alt="[por completar]" loading="lazy" />
-              <figcaption>[por completar]</figcaption>
+              <img
+                src="img/s15-enfermeria.png"
+                alt="Panel de enfermería con registro y triaje"
+                loading="lazy"
+              />
+              <figcaption>Panel de Enfermería — registro y triaje</figcaption>
             </figure>
             <figure>
-              <img src="img/s15-3.png" alt="[por completar]" loading="lazy" />
-              <figcaption>[por completar]</figcaption>
+              <img
+                src="img/s15-dashboard.png"
+                alt="Dashboard de indicadores de gestión"
+                loading="lazy"
+              />
+              <figcaption>Dashboard — KPIs y consultorios</figcaption>
             </figure>
           </div>
         </section>
